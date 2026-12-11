@@ -343,10 +343,6 @@ IntroTab:CreateButton({
 
 -- Nhật ký phiên bản (ghi chú hỗ trợ markdown)
 IntroTab:CreateSection("Nhật ký phiên bản")
-
-local NOTE_TITLE = "Ghi chú phiên bản"
-local NotesParagraph = IntroTab:CreateParagraph({Title = NOTE_TITLE, Content = " "})
-
 -- Bật RichText cho ô ghi chú rồi đổ nội dung markdown (đã đổi sang rich text) vào
 task_spawn(function()
     local rich = mdToRich(RELEASE_NOTES_MD)
