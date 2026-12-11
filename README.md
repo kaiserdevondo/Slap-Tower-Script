@@ -6,7 +6,7 @@
 
 <h3 align="center">Bộ script hỗ trợ đa chức năng cho game INSANE Troll Slap Tower 😈 trên Roblox</h3>
 
-<p align="center"><em>Bay, chạy nhanh, nhảy cao, chống tát, mở rộng tầm tát — gói gọn trong một menu.</em></p>
+<p align="center"><em>Bay, chạy nhanh, nhảy cao, chống tát, mở rộng tầm tát - gói gọn trong một menu.</em></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Lua-Roblox-5A44D8?style=for-the-badge&logo=lua&logoColor=white" alt="Lua">
@@ -30,7 +30,7 @@
 
 ## 🤖 Về dự án
 
-- Script này được tạo ra để hỗ trợ chơi **[INSANE Troll Slap Tower 😈](https://www.roblox.com/games/110470672231288)**, nhưng những game Tát khác **vẫn có thể dùng** : bay, tăng tốc, nhảy cao, chống bị tát văng, mở rộng tầm tát,... tất cả nằm trong một menu **Rayfield** gọn gàng, dễ dùng.
+- Script này được tạo ra để hỗ trợ chơi **[INSANE Troll Slap Tower 😈](https://www.roblox.com/games/110470672231288)**, nhưng những game Tát khác **vẫn có thể dùng** : bay, tăng tốc, nhảy cao, chống bị tát văng, mở rộng tầm tát,... tất cả nằm trong một menu.
 
 > [!WARNING]
 > ## ⚠️ Lưu ý
